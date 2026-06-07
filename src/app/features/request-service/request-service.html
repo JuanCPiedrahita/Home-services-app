@@ -1,0 +1,73 @@
+<h2>Solicitar Servicio</h2>
+
+<form [formGroup]="form">
+
+  <div>
+
+    <label>Nombre</label>
+
+    <input
+      type="text"
+      formControlName="nombreCliente">
+
+  </div>
+
+  <br>
+
+  <div>
+
+    <label>Teléfono</label>
+
+    <input
+      type="text"
+      formControlName="telefono">
+
+  </div>
+
+  <br>
+
+  <div>
+
+    <label>Dirección</label>
+
+    <input
+      type="text"
+      formControlName="direccion">
+
+  </div>
+
+  <br>
+
+  <div>
+
+    <label>Fecha Visita</label>
+
+    <input
+      type="date"
+      formControlName="fechaVisita">
+
+  </div>
+
+  <br>
+
+  <div>
+
+    <label>Observaciones</label>
+
+    <textarea
+      formControlName="observaciones">
+    </textarea>
+
+  </div>
+
+  <br>
+
+  <button
+    type="button"
+    (click)="guardarSolicitud()">
+
+    Solicitar
+
+  </button>
+
+</form>

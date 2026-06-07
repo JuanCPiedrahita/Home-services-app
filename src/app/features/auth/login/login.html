@@ -1,0 +1,47 @@
+<div class="login-container">
+
+  <h1>Home Services</h1>
+
+  <form [formGroup]="form">
+
+    <input
+      type="email"
+      placeholder="Correo"
+      formControlName="email">
+
+    <input
+      type="password"
+      placeholder="Contraseña"
+      formControlName="password">
+
+    <button
+      type="button"
+      (click)="login()">
+
+      Iniciar Sesión
+
+    </button>
+
+  </form>
+
+  @if(cargando()) {
+    <p>Validando usuario...</p>
+  }
+
+  @if(authStore.autenticado()) {
+
+    <hr>
+
+    <h3>Usuario autenticado</h3>
+
+    <p>
+      {{ authStore.user()?.nombre }}
+    </p>
+
+    <p>
+      {{ authStore.user()?.email }}
+    </p>
+
+  }
+
+</div>

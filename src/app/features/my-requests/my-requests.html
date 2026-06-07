@@ -1,0 +1,46 @@
+<h1>Mis Solicitudes</h1>
+
+@if(requestStore.requests().length === 0) {
+
+  <p>No existen solicitudes registradas.</p>
+
+}
+
+@for(request of requestStore.requests(); track request.id) {
+
+  <div class="request-card">
+
+    <h3>
+      Solicitud #{{ request.id }}
+    </h3>
+
+    <p>
+      Cliente:
+      {{ request.nombreCliente }}
+    </p>
+
+    <p>
+      Teléfono:
+      {{ request.telefono }}
+    </p>
+
+    <p>
+      Dirección:
+      {{ request.direccion }}
+    </p>
+
+    <p>
+      Fecha:
+      {{ request.fechaVisita }}
+    </p>
+
+    <p>
+      Estado:
+      {{ request.estado }}
+    </p>
+
+    <hr>
+
+  </div>
+
+}

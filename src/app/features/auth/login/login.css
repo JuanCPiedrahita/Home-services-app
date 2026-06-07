@@ -1,0 +1,15 @@
+.login-container {
+  width: 400px;
+  margin: 50px auto;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+}

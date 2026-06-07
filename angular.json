@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "7418b3ac-f563-4493-b123-b612400224c4"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -25,8 +26,9 @@
               }
             ],
             "styles": [
-              "src/styles.css"
-            ]
+  "@angular/material/prebuilt-themes/azure-blue.css",
+  "src/styles.css"
+]
           },
           "configurations": {
             "production": {
